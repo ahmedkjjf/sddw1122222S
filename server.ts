@@ -5,7 +5,7 @@ import fs from "fs/promises";
 import { spawn } from "child_process";
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT ? parseInt(process.env.PORT) : 3000;
 
 // Middleware
 app.use(express.json({ limit: '10mb' }));
